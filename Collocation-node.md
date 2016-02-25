@@ -1,0 +1,1 @@
+Connects to relevant words making up the collocation
