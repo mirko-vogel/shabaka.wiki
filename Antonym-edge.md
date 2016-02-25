@@ -1,0 +1,1 @@
+Undirected edge, see [[synonym edge]].
