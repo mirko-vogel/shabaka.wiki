@@ -1,1 +1,1 @@
-Undirected edge, see [antonym edge].
+Undirected edge, see [[antonym edge]].
