@@ -1,0 +1,1 @@
+Language (and source specific?) text-only node. A [[word node]] can connect to several translation nodes and a translation node can connect to several [[word nodes | word node]].
